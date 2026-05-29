@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+phishing:
+  ai:
+    azure-openai-endpoint: ${AZURE_OPENAI_ENDPOINT:https://your-resource.openai.azure.com/}
+    azure-openai-key: ${AZURE_OPENAI_KEY:your-key}
+    deployment-name: ${AZURE_OPENAI_DEPLOYMENT:gpt-4}
+  url-scanner:
+    timeout-ms: 5000
